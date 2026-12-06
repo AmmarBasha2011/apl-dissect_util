@@ -24,7 +24,7 @@ pip install dissect.util
 
 ## الكلمات اللي بتضيفها
 
-**296 عنصراً عربياً** (الدوال: 224، الثوابت: 72).
+**295 عنصراً عربياً** (الدوال: 223، الثوابت: 72).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -214,7 +214,6 @@ pip install dissect.util
 | `ديسيكت_وتيل_كومبريسيون_سيفينبيت_ديكومبريس` | `dissect.util.compression.sevenbit.decompress` | دالة |
 | `ديسيكت_وتيل_كومبريسيون_سيفينبيت_كومبريس` | `dissect.util.compression.sevenbit.compress` | دالة |
 | `ديسيكت_وتيل_كومبريسيون_كسز_ريبير_تشيكسوم` | `dissect.util.compression.xz.repair_checksum` | دالة |
-| `ديسيكت_وتيل_كومبريسيون_لز_4_ديكومبريس` | `dissect.util.compression.lz4.decompress` | دالة |
 | `ديسيكت_وتيل_كومبريسيون_لزبيتماب_ديكومبريس` | `dissect.util.compression.lzbitmap.decompress` | دالة |
 | `ديسيكت_وتيل_كومبريسيون_لزفس_LZFSE_كومبريسيد_بلوك_هيدير` | `dissect.util.compression.lzfse.LZFSECompressedBlockHeader` | دالة |
 | `ديسيكت_وتيل_كومبريسيون_لزفس_LZFSE_كومبريسيد_بلوك_هيدير_بارس_ف_1` | `dissect.util.compression.lzfse.LZFSECompressedBlockHeader.parse_v1` | دالة |
