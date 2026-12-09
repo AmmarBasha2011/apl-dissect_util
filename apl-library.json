@@ -1,20 +1,20 @@
 {
-  "name": "dissect_util",
-  "package": "dissect.util",
-  "version": "1.0.0",
-  "title": "مكتبة dissect_util — مكتبة dissect للغة APL للغة APL",
-  "description": "مكتبة dissect للغة APL. كلمات عربية للغة APL تلف حزمة dissect.",
-  "entry": "dissect_util_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dissect.util"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dissect_util"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dissect_util"
+ "name": "dissect_util",
+ "package": "dissect.util",
+ "version": "1.0.0",
+ "title": "مكتبة dissect_util للغة APL",
+ "description": "مكتبة dissect للغة APL. كلمات عربية للغة APL تلف حزمة dissect.",
+ "entry": "dissect_util_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dissect.util"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dissect_util"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dissect_util"
 }
